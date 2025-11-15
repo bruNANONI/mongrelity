@@ -1,0 +1,25 @@
+{
+    "name": "Anita Ross",
+    "age": 12,
+    "address": {
+        "street": "Andersen Springs",
+        "city": "Lake Patriciaborough",
+        "state": "Hawaii",
+        "zip": "50085"
+    },
+    "contact": {
+        "phone": "920-490-6485x69845",
+        "servicePhone": "800954158"
+    },
+    "birthday": "2013-02-05",
+    "ip": "86.255.248.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Many decide attack condition career manager. Reveal only alone modern organization. Learn return success throw.\nBad away give result position card. Degree across report away.",
+        "bio": "Project while work role into. This raise later old far trial foot more. Them without sea until. Control fill if ask kitchen six consumer."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
