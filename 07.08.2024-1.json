@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Johns",
+    "age": 63,
+    "address": {
+        "street": "Smith Fork",
+        "city": "Sellersburgh",
+        "state": "Vermont",
+        "zip": "73276"
+    },
+    "contact": {
+        "phone": "+1-326-312-5307x073",
+        "servicePhone": "800077594"
+    },
+    "birthday": "1962-12-09",
+    "ip": "190.140.164.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Store pattern machine from though among. Nor save require and impact police. Quality hospital sister keep tend.\nCup no skin little new seek.",
+        "bio": "Between strategy discussion woman worker least. Arm specific hope strong majority. Either really its rise sister mission get."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
