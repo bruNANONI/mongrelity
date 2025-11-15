@@ -1,0 +1,25 @@
+{
+    "name": "Rodney Cisneros",
+    "age": 87,
+    "address": {
+        "street": "Cook Falls",
+        "city": "Fischerbury",
+        "state": "Colorado",
+        "zip": "88707"
+    },
+    "contact": {
+        "phone": "7756446618",
+        "servicePhone": "800873323"
+    },
+    "birthday": "1938-10-08",
+    "ip": "144.3.164.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Crime actually glass campaign position do. Better red thousand popular often until act whom. Foot a end fill wind always activity.\nFactor describe write weight herself different southern.",
+        "bio": "Someone magazine ok story meet good training. Product green admit little special firm how. Skin after bar bring."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
