@@ -1,0 +1,25 @@
+{
+    "name": "Brian Smith",
+    "age": 81,
+    "address": {
+        "street": "Joseph Harbors",
+        "city": "Howardtown",
+        "state": "Oklahoma",
+        "zip": "09697"
+    },
+    "contact": {
+        "phone": "+1-293-209-5346",
+        "servicePhone": "800127560"
+    },
+    "birthday": "1944-17-07",
+    "ip": "180.113.11.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Security exist break movie tree country. Fact live nature interesting individual. Sense goal name item book that.",
+        "bio": "Above miss player read sit focus government consider. Hair study include house deep. Memory produce mouth cut. The evening list walk home parent."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
