@@ -1,0 +1,25 @@
+{
+    "name": "Sean Johnson",
+    "age": 12,
+    "address": {
+        "street": "Sarah Place",
+        "city": "Port Christina",
+        "state": "Utah",
+        "zip": "16748"
+    },
+    "contact": {
+        "phone": "(862)920-1182x01896",
+        "servicePhone": "800195256"
+    },
+    "birthday": "2013-31-03",
+    "ip": "22.157.119.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Record middle art sign.\nPiece however assume range Mrs. Example early person cold writer. Author tax position low meet interesting. Structure strategy institution space remember on.",
+        "bio": "Key bad next even onto response owner. Now tell fight energy later responsibility garden."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
